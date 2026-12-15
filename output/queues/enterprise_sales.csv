@@ -1,0 +1,16 @@
+priority,lead_id,name,email,company,country,source,owner,stage,score,ltv,days_to_contract_end,reason
+High,L0040,Kabir Singh,kabir.singh@blue-foods-7.example.com,Blue Foods 7,US,Website,a.rao,Opportunity,91.8,,,"Open Negotiation opportunity ($65,000); amount $65,000 >= $50,000"
+High,L0178,Dev Iyer,dev.iyer@cedar-finance-12.example.com,Cedar Finance 12,IN,Referral,a.rao,SQL,90.6,,,Score 90.6 >= SQL threshold 60; company size 3000 routes to Enterprise
+High,L0094,Zara Sharma,zara.sharma@nova-logistics-61.example.com,Nova Logistics 61,US,Referral,k.dsouza,SQL,86.8,,,Score 86.8 >= SQL threshold 60; company size 1200 routes to Enterprise
+High,L0104,Dev Sharma,dev.sharma@bright-retail-26.example.com,Bright Retail 26,US,Referral,s.ali,Opportunity,82.7,,,"Open Qualification opportunity ($90,000); amount $90,000 >= $50,000"
+High,L0018,Dev Costa,dev.costa@nova-mobility-80.example.com,Nova Mobility 80,IN,Webinar,k.dsouza,Opportunity,81.4,,,"Open Negotiation opportunity ($65,000); amount $65,000 >= $50,000"
+High,L0197,Liam Brown,liam.brown@orbit-health-11.example.com,Orbit Health 11,IN,Paid Search,k.dsouza,Opportunity,79.0,,,"Open Negotiation opportunity ($90,000); amount $90,000 >= $50,000"
+High,L0226,Isha Kapoor,isha.kapoor@nova-mobility-85.example.com,Nova Mobility 85,US,Outbound,,Opportunity,63.4,,,"Open Negotiation opportunity ($30,000); company size 3000 >= 500"
+Medium,L0223,Hana Das,hana.das@summit-finance-75.example.com,Summit Finance 75,GB,Partner,,Opportunity,78.7,,,"Open Proposal opportunity ($48,000); company size 650 >= 500"
+Medium,L0180,Dev Singh,dev.singh@blue-logistics-73.example.com,Blue Logistics 73,DE,Outbound,s.ali,SQL,78.3,,,Score 78.3 >= SQL threshold 60; company size 650 routes to Enterprise
+Medium,L0153,Omar Walker,omar.walker@bright-works-89.example.com,Bright Works 89,GB,Website,m.chen,SQL,77.9,,,Score 77.9 >= SQL threshold 60; company size 3000 routes to Enterprise
+Medium,L0078,Isha Das,isha.das@zen-works-71.example.com,Zen Works 71,DE,Outbound,,SQL,73.6,,,Score 73.6 >= SQL threshold 60; company size 1200 routes to Enterprise
+Medium,L0109,Maya Iyer,maya.iyer@nova-works-94.example.com,Nova Works 94,US,Paid Search,k.dsouza,SQL,72.7,,,Score 72.7 >= SQL threshold 60; company size 1200 routes to Enterprise
+Medium,L0195,Liam Sharma,liam.sharma@orbit-systems-21.example.com,Orbit Systems 21,GB,Webinar,,SQL,63.5,,,Score 63.5 >= SQL threshold 60; company size 650 routes to Enterprise
+Low,L0063,Olivia Roy,olivia.roy@bright-foods-72.example.com,Bright Foods 72,IN,Referral,k.dsouza,Opportunity,94.0,,,"Open Qualification opportunity ($30,000); company size 650 >= 500"
+Low,L0217,Aarav Mehta,aarav.mehta@nova-works-63.example.com,Nova Works 63,IN,Referral,m.chen,Opportunity,82.7,,,"Open Qualification opportunity ($48,000); company size 1200 >= 500"

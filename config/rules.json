@@ -1,0 +1,22 @@
+{
+  "rules_version": "1.0",
+  "score": {
+    "half_life_days": 90,
+    "total_cap": 100,
+    "weights": {"demo_request": 30, "meeting": 25, "call": 15, "form_submit": 10, "web_visit": 3, "email_open": 1},
+    "type_caps": {"demo_request": 30, "meeting": 25, "call": 30, "form_submit": 20, "web_visit": 15, "email_open": 5}
+  },
+  "thresholds": {"sql": 60, "mql": 20},
+  "customer": {
+    "renewal_window_days": 90,
+    "overdue_grace_days": 30,
+    "renewal_high_priority_days": 30,
+    "onboarding_days": 60,
+    "onboarding_high_priority_days": 14,
+    "high_value_ltv": 50000
+  },
+  "opportunity": {"enterprise_amount": 50000, "enterprise_company_size": 500},
+  "dormant_days": 90,
+  "reengage_days": 14,
+  "open_ticket_statuses": ["open", "pending", "escalated"]
+}

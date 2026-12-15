@@ -1,0 +1,12 @@
+priority,lead_id,name,email,company,country,source,owner,stage,score,ltv,days_to_contract_end,reason
+Low,L0210,Emma Brown,emma.brown@north-works-87.example.com,North Works 87,IN,Website,s.ali,Disqualified,12.5,,,Marked Disqualified by sales; never routed to a sales queue
+Low,L0199,Isha Fox,isha.fox@bright-studio-37.example.com,Bright Studio 37,US,Trade Show,s.ali,Disqualified,12.4,,,Marked Disqualified by sales; never routed to a sales queue
+Low,L0216,Nina Brown,nina.brown@orbit-systems-82.example.com,Orbit Systems 82,GB,Webinar,k.dsouza,Disqualified,10.9,,,Marked Disqualified by sales; never routed to a sales queue
+Low,L0151,Dev Nguyen,dev.nguyen@pioneer-studio-54.example.com,Pioneer Studio 54,IN,Webinar,,Disqualified,9.3,,,Marked Disqualified by sales; never routed to a sales queue
+Low,L0201,Liam Kapoor,liam.kapoor@cedar-retail-63.example.com,Cedar Retail 63,GB,Webinar,s.ali,Disqualified,8.7,,,Marked Disqualified by sales; never routed to a sales queue
+Low,L0034,Sofia Iyer,sofia.iyer@zen-works-68.example.com,Zen Works 68,US,Outbound,m.chen,Disqualified,8.5,,,Marked Disqualified by sales; never routed to a sales queue
+Low,L0215,Dev Garcia,dev.garcia@zen-finance-35.example.com,Zen Finance 35,US,Trade Show,s.ali,Disqualified,7.1,,,Marked Disqualified by sales; never routed to a sales queue
+Low,L0099,Priya Mehta,priya.mehta@north-logistics-51.example.com,North Logistics 51,IN,Referral,,Disqualified,4.7,,,Marked Disqualified by sales; never routed to a sales queue
+Low,L0097,Liam Müller,liam.muller@orbit-logistics-34.example.com,Orbit Logistics 34,IN,Website,s.ali,Disqualified,4.4,,,Marked Disqualified by sales; never routed to a sales queue
+Low,L0087,Sofia Roy,sofia.roy@north-retail-95.example.com,North Retail 95,GB,Webinar,a.rao,Disqualified,3.1,,,Marked Disqualified by sales; never routed to a sales queue
+Low,L0230,Kabir Das,kabir.das@zen-systems-44.example.com,Zen Systems 44,GB,Trade Show,a.rao,Disqualified,1.9,,,Marked Disqualified by sales; never routed to a sales queue

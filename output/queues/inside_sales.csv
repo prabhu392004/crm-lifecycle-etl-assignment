@@ -1,0 +1,35 @@
+priority,lead_id,name,email,company,country,source,owner,stage,score,ltv,days_to_contract_end,reason
+High,L0185,Liam Rossi,liam.rossi@blue-foods-50.example.com,Blue Foods 50,US,Trade Show,k.dsouza,SQL,94.7,,,Score 94.7 >= SQL threshold 60
+High,L0205,Arjun Smith,arjun.smith@pioneer-retail-99.example.com,Pioneer Retail 99,US,Referral,a.rao,SQL,89.4,,,Score 89.4 >= SQL threshold 60
+High,L0136,Kabir Lee,kabir.lee@zen-works-99.example.com,Zen Works 99,IN,Paid Search,,SQL,88.8,,,Score 88.8 >= SQL threshold 60
+High,L0233,Rohan Patel,rohan.patel@apex-logistics-14.example.com,Apex Logistics 14,DE,Trade Show,,Opportunity,88.1,,,"Open Negotiation opportunity ($30,000); below enterprise thresholds"
+High,L0009,Nina Mehta,nina.mehta@nova-works-10.example.com,Nova Works 10,IN,Webinar,s.ali,SQL,84.9,,,Score 84.9 >= SQL threshold 60
+High,L0179,Emma Khan,emma.khan@nova-labs-18.example.com,Nova Labs 18,GB,Webinar,k.dsouza,SQL,83.7,,,Score 83.7 >= SQL threshold 60
+High,L0173,Maya Das,maya.das@cedar-studio-15.example.com,Cedar Studio 15,IN,Trade Show,a.rao,SQL,83.3,,,Score 83.3 >= SQL threshold 60
+High,L0088,Arjun Patel,arjun.patel@cedar-health-60.example.com,Cedar Health 60,US,Trade Show,,SQL,81.7,,,Score 81.7 >= SQL threshold 60
+High,L0239,Dev Patel,dev.patel@pioneer-systems-54.example.com,Pioneer Systems 54,DE,Trade Show,,Opportunity,69.0,,,"Open Negotiation opportunity ($15,000); below enterprise thresholds"
+High,L0172,Rohan Nguyen,rohan.nguyen@zen-health-97.example.com,Zen Health 97,US,Referral,m.chen,Opportunity,65.5,,,"Open Negotiation opportunity ($30,000); below enterprise thresholds"
+High,L0142,Nina Silva,nina.silva@blue-logistics-99.example.com,Blue Logistics 99,IN,Partner,m.chen,Opportunity,63.4,,,"Open Negotiation opportunity ($30,000); below enterprise thresholds"
+Medium,L0158,Omar Walker,omar.walker@zen-studio-12.example.com,Zen Studio 12,US,Referral,s.ali,Opportunity,90.7,,,"Open Proposal opportunity ($15,000); below enterprise thresholds"
+Medium,L0147,Sofia Rossi,sofia.rossi@orbit-systems-26.example.com,Orbit Systems 26,US,Website,m.chen,Opportunity,85.4,,,"Open Proposal opportunity ($8,000); below enterprise thresholds"
+Medium,L0214,Emma Rossi,emma.rossi@blue-works-76.example.com,Blue Works 76,IN,Partner,m.chen,SQL,79.4,,,Score 79.4 >= SQL threshold 60
+Medium,L0016,Ethan Müller,ethan.muller@north-studio-98.example.com,North Studio 98,AE,Referral,k.dsouza,Opportunity,77.9,,,"Open Proposal opportunity ($8,000); below enterprise thresholds"
+Medium,L0113,Hana Lee,hana.lee@apex-mobility-4.example.com,Apex Mobility 4,US,Partner,a.rao,SQL,77.8,,,Score 77.8 >= SQL threshold 60
+Medium,L0154,Rohan Das,rohan.das@zen-mobility-65.example.com,Zen Mobility 65,IN,Paid Search,,SQL,76.7,,,Score 76.7 >= SQL threshold 60
+Medium,L0108,Isha Müller,isha.muller@blue-logistics-58.example.com,Blue Logistics 58,IN,Trade Show,,SQL,75.5,,,Score 75.5 >= SQL threshold 60
+Medium,L0122,Olivia Silva,olivia.silva@blue-health-27.example.com,Blue Health 27,IN,Website,,Opportunity,73.7,,,"Open Proposal opportunity ($30,000); below enterprise thresholds"
+Medium,L0141,Emma Fox,emma.fox@zen-foods-10.example.com,Zen Foods 10,US,Trade Show,m.chen,SQL,72.5,,,Score 72.5 >= SQL threshold 60
+Medium,L0190,Nina Khan,nina.khan@summit-labs-82.example.com,Summit Labs 82,IN,Trade Show,,SQL,69.0,,,Score 69.0 >= SQL threshold 60
+Medium,L0033,Isha Rossi,isha.rossi@nova-finance-45.example.com,Nova Finance 45,IN,Website,,Opportunity,65.8,,,"Open Proposal opportunity ($48,000); below enterprise thresholds"
+Medium,L0191,Zara Das,zara.das@summit-systems-7.example.com,Summit Systems 7,IN,Website,m.chen,SQL,64.5,,,Score 64.5 >= SQL threshold 60
+Medium,L0145,Noah Das,noah.das@blue-retail-12.example.com,Blue Retail 12,US,Paid Search,m.chen,SQL,64.3,,,Score 64.3 >= SQL threshold 60
+Medium,L0207,Zara Khan,zara.khan@bright-retail-40.example.com,Bright Retail 40,IN,Website,s.ali,SQL,63.0,,,Score 63.0 >= SQL threshold 60
+Medium,L0213,Rohan Fox,rohan.fox@apex-systems-42.example.com,Apex Systems 42,AE,Website,s.ali,SQL,63.0,,,Score 63.0 >= SQL threshold 60
+Medium,L0012,Maya Singh,maya.singh@summit-health-84.example.com,Summit Health 84,IN,Paid Search,,SQL,60.4,,,Score 60.4 >= SQL threshold 60
+Medium,L0227,Dev Khan,dev.khan@summit-logistics-83.example.com,Summit Logistics 83,IN,Webinar,a.rao,SQL,60.3,,,Score 60.3 >= SQL threshold 60
+Low,L0083,Sofia Roy,sofia.roy@cedar-finance-55.example.com,Cedar Finance 55,AE,Partner,m.chen,Opportunity,81.2,,,"Open Qualification opportunity ($15,000); below enterprise thresholds"
+Low,L0036,Noah Mehta,noah.mehta@north-labs-33.example.com,North Labs 33,GB,Paid Search,,Opportunity,80.3,,,"Open Qualification opportunity ($8,000); below enterprise thresholds"
+Low,L0098,Zara Nguyen,zara.nguyen@orbit-health-5.example.com,Orbit Health 5,GB,Webinar,a.rao,Opportunity,79.3,,,"Open Qualification opportunity ($48,000); below enterprise thresholds"
+Low,L0081,Omar Iyer,omar.iyer@apex-studio-74.example.com,Apex Studio 74,GB,Website,k.dsouza,Opportunity,78.6,,,"Open Qualification opportunity ($48,000); below enterprise thresholds"
+Low,L0124,Chloe Brown,chloe.brown@cedar-studio-19.example.com,Cedar Studio 19,AE,Outbound,,Opportunity,69.9,,,"Open Qualification opportunity ($15,000); below enterprise thresholds"
+Low,L0222,Noah Smith,noah.smith@apex-labs-73.example.com,Apex Labs 73,GB,Website,,Opportunity,58.5,,,"Open Qualification opportunity ($48,000); below enterprise thresholds"

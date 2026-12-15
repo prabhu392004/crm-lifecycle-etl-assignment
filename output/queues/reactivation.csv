@@ -1,0 +1,18 @@
+priority,lead_id,name,email,company,country,source,owner,stage,score,ltv,days_to_contract_end,reason
+Medium,L0134,Hana Patel,hana.patel@bright-works-57.example.com,Bright Works 57,DE,Trade Show,k.dsouza,Lost,12.4,,,Lead marked Lost; recent engagement detected (score 12)
+Low,L0183,Emma Fox,emma.fox@nova-finance-35.example.com,Nova Finance 35,US,Partner,,Lost,7.6,,,Lead marked Lost; idle 117 days
+Low,L0110,Maya Garcia,maya.garcia@blue-logistics-89.example.com,Blue Logistics 89,IN,Webinar,,Lost,6.3,,,Lead marked Lost; idle 233 days
+Low,L0072,Hana Fox,hana.fox@summit-works-14.example.com,Summit Works 14,US,Paid Search,s.ali,Lost,5.7,,,Lead marked Lost; idle 145 days
+Low,L0061,Emma Singh,emma.singh@cedar-works-49.example.com,Cedar Works 49,IN,Webinar,s.ali,Lost,1.6,,,Lead marked Lost; idle 176 days
+Low,L0025,Zara Walker,zara.walker@zen-labs-30.example.com,Zen Labs 30,US,Partner,k.dsouza,Lost,1.4,,,Lead marked Lost; idle 176 days
+Low,L0194,Zara Roy,zara.roy@bright-mobility-1.example.com,Bright Mobility 1,GB,Outbound,a.rao,Dormant,1.3,,,No activity or creation in 136 days (> 90)
+Low,L0221,Noah Rossi,noah.rossi@bright-mobility-42.example.com,Bright Mobility 42,AE,Webinar,a.rao,Lost,0.9,,,Lead marked Lost; idle 110 days
+Low,L0077,Omar Das,omar.das@zen-logistics-46.example.com,Zen Logistics 46,GB,Paid Search,s.ali,Dormant,0.7,,,No activity or creation in 215 days (> 90)
+Low,L0054,Emma Kapoor,emma.kapoor@zen-works-95.example.com,Zen Works 95,DE,Paid Search,k.dsouza,Dormant,0.5,,,No activity or creation in 265 days (> 90)
+Low,L0202,Emma Costa,emma.costa@bright-mobility-77.example.com,Bright Mobility 77,US,Website,s.ali,Dormant,0.4,,,No activity or creation in 269 days (> 90)
+Low,L0007,Nina Fox,nina.fox@north-works-54.example.com,North Works 54,IN,Outbound,a.rao,Dormant,0.3,,,No activity or creation in 257 days (> 90)
+Low,L0171,Maya Kapoor,maya.kapoor@nova-mobility-93.example.com,Nova Mobility 93,US,Website,m.chen,Dormant,0.3,,,No activity or creation in 276 days (> 90)
+Low,L0128,Ethan Kapoor,ethan.kapoor@apex-foods-61.example.com,Apex Foods 61,US,Outbound,m.chen,Dormant,0.2,,,No activity or creation in 323 days (> 90)
+Low,L0164,Olivia Khan,olivia.khan@cedar-foods-42.example.com,Cedar Foods 42,US,Referral,,Dormant,0.2,,,No activity or creation in 193 days (> 90)
+Low,L0115,Sofia Walker,sofia.walker@blue-health-52.example.com,Blue Health 52,AE,Partner,,Dormant,0.1,,,No activity or creation in 355 days (> 90)
+Low,L0237,Emma Sharma,emma.sharma@summit-works-44.example.com,Summit Works 44,US,Partner,k.dsouza,Dormant,0.1,,,No activity or creation in 345 days (> 90)
